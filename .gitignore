@@ -8,6 +8,12 @@ wheels/
 AGENTS.md
 output
 .idea/
+<<<<<<< HEAD
+=======
+Exotherm Installer.zip
+executable + internals
+iss.iss
+>>>>>>> b8712e3 (V1.0)
 
 
 # Virtual environments
